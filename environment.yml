@@ -1,0 +1,17 @@
+name: researchbridge
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - fastapi
+  - uvicorn
+  - pydantic>=2.0
+  - pytest
+  - httpx
+  - pyyaml
+  - jinja2
+  - scikit-learn
+  - pip
+  - pip:
+      - python-multipart

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchbridge"
+version = "0.1.0"
+description = "ResearchBridge AI - Microsoft Foundry-aligned Multi-Agent Architecture & Prototype"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["researchbridge*", "schemas*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest_tmp"
