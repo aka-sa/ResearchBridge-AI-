@@ -58,4 +58,5 @@ uvicorn researchbridge.api.app:app --app-dir src --reload
 
 ### Youtube 
 
-- Video: [Youtube]((https://www.youtube.com/watch?v=Q8zRaA2Z1RY))
+- Video: [![Watch the video](https://youtube.com)](https://www.youtube.com/watch?v=Q8zRaA2Z1RY)
+
