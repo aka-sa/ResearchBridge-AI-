@@ -55,3 +55,7 @@ pytest -v
 # 5. Start the FastAPI server & interactive dashboard (http://127.0.0.1:8000)
 uvicorn researchbridge.api.app:app --app-dir src --reload
 ```
+
+### Youtube 
+
+- Video: [Youtube]((https://www.youtube.com/watch?v=Q8zRaA2Z1RY))
